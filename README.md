@@ -18,5 +18,7 @@ A hands-on IT operations lab for a fictional 25-person company, **Lakeview Logis
 
 ## About me
 IT support & operations professional in Toronto with 4+ years across Microsoft, Shopify, Concentrix and Accenture.
+
 Microsoft Certified: Azure Fundamentals (AZ-900) · AWS Solutions Architect – Associate (in progress)
+
 [LinkedIn](https://linkedin.com/in/minna-saju-bb02751ba)
