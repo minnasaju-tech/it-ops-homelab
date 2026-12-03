@@ -1,7 +1,9 @@
 # SOP-001 – Password Reset with Identity Verification
 
 **Owner:** Lakeview Logistics IT Service Desk
+
 **Applies to:** Active Directory and Microsoft Entra ID user accounts
+
 **Last updated:** December 2026
 
 ## Purpose
